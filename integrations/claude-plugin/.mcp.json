@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "galerna-anon": {
+      "command": "galerna-anon",
+      "args": ["mcp"],
+      "timeout": 900000
+    }
+  }
+}

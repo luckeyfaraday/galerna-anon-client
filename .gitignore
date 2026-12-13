@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.galerna-anon/
+dist/
+build/
+.venv/
+
+# Vaults, caches, and upstream capture logs
+vaults/
+caches/
+*.jsonl
+*.enc
+sessions.json
+
+# Agent/tool state dirs
+.context-workspace/
+.hermes/
+.codex/

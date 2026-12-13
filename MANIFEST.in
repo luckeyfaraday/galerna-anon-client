@@ -1,0 +1,3 @@
+include README.md INSTALL.md LICENSE
+recursive-include integrations *.json *.md *.toml
+recursive-include tests *.py

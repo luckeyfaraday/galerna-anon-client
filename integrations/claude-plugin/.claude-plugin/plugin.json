@@ -1,0 +1,8 @@
+{
+  "name": "galerna-anon",
+  "version": "0.1.1",
+  "description": "Galerna Anon local privacy proxy glue: MCP server, SessionStart registration, UserPromptSubmit seatbelt, and placeholder-handling skill.",
+  "author": {
+    "name": "Galerna"
+  }
+}

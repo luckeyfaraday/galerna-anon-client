@@ -1,0 +1,25 @@
+# Galerna Anon — Codex config snippet
+# Do NOT paste this globally until you are ready to route all Codex sessions through
+# the local daemon. For opt-in per launch, use:
+#   galerna-anon run codex            # ChatGPT sign-in
+#   galerna-anon run codex --api-key  # OpenAI API key
+
+# --- Option A: ChatGPT sign-in (subscription) ---
+model_provider = "galerna-anon"
+
+[model_providers.galerna-anon]
+name = "Galerna Anon (local)"
+base_url = "http://127.0.0.1:8742/codex/backend-api/codex"
+wire_api = "responses"
+requires_openai_auth = true
+
+# --- Option B: OpenAI API key ---
+# Remove `model_provider` and `[model_providers.galerna-anon]` above and uncomment:
+# openai_base_url = "http://127.0.0.1:8742/openai/v1"
+
+# --- Optional: MCP server ---
+[mcp_servers.galerna-anon]
+command = "galerna-anon"
+args = ["mcp"]
+startup_timeout_sec = 30
+tool_timeout_sec = 900
